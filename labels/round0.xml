@@ -45,7 +45,6 @@
   <image id="10" name="d19_156.jpg" width="480" height="300">
     <box label="car" xtl="119.00" ytl="136.00" xbr="185.00" ybr="181.00" occluded="0" z_order="0" />
     <box label="car" xtl="234.00" ytl="141.00" xbr="255.00" ybr="159.00" occluded="0" z_order="0" />
-    <box label="car" xtl="0.00" ytl="127.00" xbr="66.00" ybr="160.00" occluded="0" z_order="0" />
     <box label="pedestrian" xtl="307.00" ytl="136.00" xbr="315.00" ybr="158.00" occluded="0" z_order="0" />
   </image>
   <image id="11" name="d19_165.jpg" width="480" height="300">
@@ -56,7 +55,7 @@
     <box label="car" xtl="0.00" ytl="115.00" xbr="83.00" ybr="204.00" occluded="0" z_order="0" />
     <box label="car" xtl="75.00" ytl="121.00" xbr="139.00" ybr="175.00" occluded="0" z_order="0" />
     <box label="car" xtl="128.00" ytl="127.00" xbr="165.00" ybr="166.00" occluded="0" z_order="0" />
-    <box label="car" xtl="458.00" ytl="128.00" xbr="479.00" ybr="182.00" occluded="0" z_order="0" />
+    <box label="pedestrian" xtl="458.00" ytl="128.00" xbr="479.00" ybr="182.00" occluded="0" z_order="0" />
     <box label="car" xtl="215.00" ytl="134.00" xbr="233.00" ybr="150.00" occluded="0" z_order="0" />
   </image>
   <image id="13" name="d19_195.jpg" width="480" height="300" />
